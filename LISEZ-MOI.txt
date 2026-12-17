@@ -1,18 +1,17 @@
-OBJECTIF MATHYS MANETA
+OBJECTIF MATHYS MANETA — VERSION CORRIGÉE
 
-Application web progressive (PWA) de suivi personnel.
+Corrections et nouveautés :
+- Navigation mobile défilante pour éviter que les onglets se chevauchent.
+- Cache de l'application renouvelé pour forcer le chargement de la version corrigée.
+- Calendrier de menus sur 7 jours et accès à la semaine suivante.
+- Sélection de plusieurs viandes pour la semaine : poulet, dinde, bœuf, porc et veau.
+- Préférences mémorisées séparément pour chaque semaine.
+- Liste de courses indiquant les viandes choisies.
 
-Installation iPhone :
-1. Héberger le contenu de ce dossier sur GitHub Pages (HTTPS).
-2. Ouvrir l'adresse du site dans Safari.
-3. Toucher Partager > Sur l'écran d'accueil > Ajouter.
+Mise à jour GitHub :
+1. Décompresser cette archive.
+2. Remplacer les anciens fichiers du dépôt GitHub par ceux de cette archive.
+3. Valider avec Commit changes.
+4. Recharger le site sur l'iPhone. Si l'ancienne version reste affichée, fermer Safari puis rouvrir le site.
 
-Fonctions :
-- Suivi du poids, historique et graphique
-- Journal alimentaire
-- Calendrier de menus sur 7 jours, avec rotation hebdomadaire et accès à la semaine suivante
-- Liste de courses hebdomadaire
-- Suivi manuel de la marche et de l'hydratation
-- Thème clair/sombre et export des données
-
-Les données de suivi restent stockées localement dans le navigateur. Le calendrier propose des idées de repas économiques sans poisson ; il ne remplace pas un avis médical.
+Les données de suivi restent stockées localement dans le navigateur. Les menus sont des idées de repas à adapter à tes besoins.
