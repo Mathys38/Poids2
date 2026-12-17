@@ -1,0 +1,18 @@
+OBJECTIF MATHYS MANETA
+
+Application web progressive (PWA) de suivi personnel.
+
+Installation iPhone :
+1. Héberger le contenu de ce dossier sur GitHub Pages (HTTPS).
+2. Ouvrir l'adresse du site dans Safari.
+3. Toucher Partager > Sur l'écran d'accueil > Ajouter.
+
+Fonctions :
+- Suivi du poids, historique et graphique
+- Journal alimentaire
+- Calendrier de menus sur 7 jours, avec rotation hebdomadaire et accès à la semaine suivante
+- Liste de courses hebdomadaire
+- Suivi manuel de la marche et de l'hydratation
+- Thème clair/sombre et export des données
+
+Les données de suivi restent stockées localement dans le navigateur. Le calendrier propose des idées de repas économiques sans poisson ; il ne remplace pas un avis médical.
