@@ -1,11 +1,11 @@
 {
   "name": "Objectif Mathys Maneta",
   "short_name": "Objectif Mathys",
-  "description": "Suivi personnel du poids, de la marche, des repas, des menus et de l'hydratation.",
+  "description": "Objectif Mathys Maneta — application de suivi personnel, version 1.2.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f4f7f4",
-  "theme_color": "#16734b",
+  "background_color": "#f3f6fb",
+  "theme_color": "#176e70",
   "lang": "fr",
   "icons": [
     {

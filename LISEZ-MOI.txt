@@ -1,17 +1,21 @@
-OBJECTIF MATHYS MANETA — VERSION CORRIGÉE
+OBJECTIF MATHYS MANETA — VERSION 1.2
 
-Corrections et nouveautés :
-- Navigation mobile défilante pour éviter que les onglets se chevauchent.
-- Cache de l'application renouvelé pour forcer le chargement de la version corrigée.
-- Calendrier de menus sur 7 jours et accès à la semaine suivante.
-- Sélection de plusieurs viandes pour la semaine : poulet, dinde, bœuf, porc et veau.
-- Préférences mémorisées séparément pour chaque semaine.
-- Liste de courses indiquant les viandes choisies.
+Nouveautés :
+- Nouveau design moderne bleu nuit et turquoise.
+- Nouveau logo avec monogramme M et symbole de progression.
+- Version affichée dans l'application : 1.2.
+- Compteur de pas quotidien : ajout rapide de 500, 1 000 ou 2 000 pas.
+- Saisie ou correction du total de pas.
+- Objectif quotidien personnalisable, mémorisé sur l'appareil.
+- Progression et nombre de pas restants affichés automatiquement.
+
+Important :
+Le compteur ne lit pas automatiquement les capteurs de l'iPhone ni Apple Santé. Une PWA ne peut pas effectuer un comptage fiable des pas en continu en arrière-plan. Reporte les pas affichés par l'app Santé ou ta montre connectée.
 
 Mise à jour GitHub :
 1. Décompresser cette archive.
 2. Remplacer les anciens fichiers du dépôt GitHub par ceux de cette archive.
 3. Valider avec Commit changes.
-4. Recharger le site sur l'iPhone. Si l'ancienne version reste affichée, fermer Safari puis rouvrir le site.
+4. Fermer puis rouvrir Safari pour charger la version 1.2.
 
-Les données de suivi restent stockées localement dans le navigateur. Les menus sont des idées de repas à adapter à tes besoins.
+Les données de suivi existantes restent stockées localement dans le navigateur.
